@@ -1,0 +1,1 @@
+SELECT id, market, location FROM series ORDER BY id LIMIT 5
